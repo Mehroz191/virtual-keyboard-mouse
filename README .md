@@ -152,7 +152,7 @@ To collect your own photos and fine-tune the model, run `python tools/capture_ph
 │   ├── capture_photos.py
 │   └── review_photos.py
 ├── training/            training and fine-tuning notebooks
-├── docs/                training result plots
+├── doc/                training result plots
 └── assets/              demo GIF and video
 ```
 
