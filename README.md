@@ -173,5 +173,4 @@ To collect your own photos and fine-tune the model, run `python tools/capture_ph
 
 Sabeen Zulfiqar, Ahad Abbas and Mehroz, supervised by Engr. Muhammad Farooq, Department of Electrical Engineering, University of Engineering and Technology, Peshawar. App rebuild and fine-tuning by Mehroz.
 
-- LinkedIn: [linkedin.com/in/mehroz-khan-77341a167](https://www.linkedin.com/in/mehroz-khan-77341a167)
-- Email: mehrozkhan473@gmail.com
+
